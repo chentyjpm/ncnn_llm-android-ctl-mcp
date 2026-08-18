@@ -1,3 +1,5 @@
+
+
 # ncnn_llm_ctl（Android 9+）
 
 这是一个 Android Studio 工程（Java），基于无障碍服务（AccessibilityService）获取**系统/其他应用**的 UI 结构，并集成 ncnn_llm 在本机启动 OpenAI 风格 HTTP 服务，让大模型调用工具执行自动化操作。
@@ -57,6 +59,8 @@
 ## 构建（Windows / Android Studio 默认安装）
 
 用 Android Studio 直接打开仓库根目录：`d:\Android\ncnn_llm-android-ctl-mcp`
+
+仓库已内置 `third_party/ncnn_headers`（NCNN 头文件），供 NDK 编译使用。
 
 命令行编译（可选）：
 
